@@ -4,7 +4,7 @@ I am a master's student in Economics and Management at Leibniz Universität Hann
 
 ## Data analysis projects
 
-| | Project | What I found | Tools |
+| | Project | About the project | Tools |
 | --- | --- | --- | --- |
-| 1 | [Vehicle complaint quality analysis](https://github.com/kimbeauty/vehicle-complaints-sql) | Rear camera complaints jumped from 17 to 134 in one month, mostly from one car model | MySQL, Python |
-| 2 | [Bitcoin and ECB announcements] | No significant immediate reaction overall, but positive returns after rate hikes | Python |
+| 1 | [Vehicle complaint quality analysis](https://github.com/kimbeauty/vehicle-complaints-sql) | Analyzes 152,676 US vehicle complaints to find car components with a sudden rise in problems | MySQL, Python |
+| 2 | Bitcoin and ECB announcements (coming soon) | Event study on how hourly Bitcoin prices react to interest rate announcements of the European Central Bank | Python |
