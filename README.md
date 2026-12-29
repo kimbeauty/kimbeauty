@@ -7,4 +7,4 @@ I am a master's student in Economics and Management at Leibniz Universität Hann
 | | Project | What I found | Tools |
 | --- | --- | --- | --- |
 | 1 | [Vehicle complaint quality analysis](https://github.com/kimbeauty/vehicle-complaints-sql) | Rear camera complaints jumped from 17 to 134 in one month, mostly from one car model | MySQL, Python |
-| 2 | [Bitcoin and ECB announcements](저장소 주소) | No significant immediate reaction overall, but positive returns after rate hikes | Python |
+| 2 | [Bitcoin and ECB announcements] | No significant immediate reaction overall, but positive returns after rate hikes | Python |
